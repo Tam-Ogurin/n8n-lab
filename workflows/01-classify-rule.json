@@ -1,8 +1,8 @@
 [
   {
-    "updatedAt": "2026-11-30T03:37:48.697Z",
-    "createdAt": "2026-11-30T03:24:28.394Z",
-    "id": "SZ7yCnM3EyX66Y5T",
+    "updatedAt": "2026-12-21T01:41:31.123Z",
+    "createdAt": "2026-12-21T01:36:37.655Z",
+    "id": "m2Ng5wnCrpNXpJXK",
     "name": "01-classfiy-rule",
     "description": null,
     "active": false,
@@ -13,10 +13,10 @@
         "type": "n8n-nodes-base.manualTrigger",
         "typeVersion": 1,
         "position": [
-          -192,
-          -112
+          0,
+          96
         ],
-        "id": "b95886ef-804d-4c67-9dc0-a667f3b116c4",
+        "id": "3a7547ad-b08d-4199-a6b2-f5aa0ff27ed9",
         "name": "When clicking ‘Execute workflow’"
       },
       {
@@ -37,19 +37,28 @@
                   "type": "string",
                   "operation": "contains"
                 }
+              },
+              {
+                "id": "7eeb9c2d-81f2-42a1-aa22-df367b6705c3",
+                "leftValue": "={{ $json.message }} ",
+                "rightValue": "ขาด",
+                "operator": {
+                  "type": "string",
+                  "operation": "contains"
+                }
               }
             ],
-            "combinator": "and"
+            "combinator": "or"
           },
           "options": {}
         },
         "type": "n8n-nodes-base.if",
         "typeVersion": 2.4,
         "position": [
-          256,
-          -112
+          448,
+          96
         ],
-        "id": "0b35a78c-d255-473b-8476-e23a8176c461",
+        "id": "c66a64c1-8e4e-4398-9924-045b481640fe",
         "name": "If"
       },
       {
@@ -69,10 +78,10 @@
         "type": "n8n-nodes-base.set",
         "typeVersion": 3.5,
         "position": [
-          480,
-          -16
+          672,
+          192
         ],
-        "id": "dd85b57b-a499-424e-b97a-663709eebc1c",
+        "id": "e5091649-7d11-4834-bbda-42b173155b3a",
         "name": "Edit Fields"
       },
       {
@@ -92,10 +101,10 @@
         "type": "n8n-nodes-base.set",
         "typeVersion": 3.5,
         "position": [
-          32,
-          -112
+          224,
+          96
         ],
-        "id": "27ceb6dc-8c32-4a17-830d-ab34039d22dc",
+        "id": "4ad1cb18-455e-4910-9e03-d1569bd394fa",
         "name": "Edit fields"
       },
       {
@@ -115,10 +124,10 @@
         "type": "n8n-nodes-base.set",
         "typeVersion": 3.5,
         "position": [
-          480,
-          -208
+          672,
+          0
         ],
-        "id": "a1283572-5e6c-4beb-8d4a-ce2e23e74eea",
+        "id": "cdcefe80-380c-4d45-85d5-5b41c27bd86c",
         "name": "Edit Fields1"
       }
     ],
@@ -172,18 +181,18 @@
     "meta": null,
     "nodeGroups": [],
     "pinData": {},
-    "versionId": "f234ded1-f379-498d-93c0-cb74585644dd",
+    "versionId": "6c23e86b-933f-41c4-81e4-e562022d920e",
     "activeVersionId": null,
-    "versionCounter": 43,
+    "versionCounter": 8,
     "triggerCount": 0,
     "sourceWorkflowId": null,
     "tags": [],
     "shared": [
       {
-        "updatedAt": "2026-11-30T03:24:28.397Z",
-        "createdAt": "2026-11-30T03:24:28.397Z",
+        "updatedAt": "2026-12-21T01:36:37.657Z",
+        "createdAt": "2026-12-21T01:36:37.657Z",
         "role": "workflow:owner",
-        "workflowId": "SZ7yCnM3EyX66Y5T",
+        "workflowId": "m2Ng5wnCrpNXpJXK",
         "projectId": "gGZqc9hpJNzsewPa",
         "project": {
           "updatedAt": "2026-11-30T03:13:57.601Z",
